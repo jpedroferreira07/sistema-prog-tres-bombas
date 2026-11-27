@@ -7,3 +7,7 @@ O objetivo foi praticar eletrônica, programação de microcontrolador e montage
 - Explicação completa do trabalho, feita pelo professor: https://claytonjasilva.github.io/arq_aulas/trabalho_ap1_tres_bombas.html
 - Página do projeto no meu portfólio: https://jpedroferreira07.github.io/portfolio/
 
+## Minha participação
+
+Ajudei em todas as partes do projeto, trabalhando em grupo: na montagem da placa, na programação e no projeto da caixa impressa em 3D.
+
