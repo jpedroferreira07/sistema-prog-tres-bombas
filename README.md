@@ -11,3 +11,12 @@ O objetivo foi praticar eletrônica, programação de microcontrolador e montage
 
 Ajudei em todas as partes do projeto, trabalhando em grupo: na montagem da placa, na programação e no projeto da caixa impressa em 3D.
 
+## Como funciona
+
+1. Três potenciômetros simulam o nível de três reservatórios, de 0 a 100%.
+2. O Arduino Mega lê cada nível e decide sobre a bomba daquele reservatório, representada por um LED.
+3. A bomba liga abaixo de 30%, desliga acima de 80% e mantém o estado entre os dois valores (histerese), o que evita liga e desliga rápido.
+4. O display de 7 segmentos mostra a faixa de nível, de 1 a 9: quanto maior o nível, maior o dígito.
+5. O alarme preventivo acende um LED quando o nível está perto do limite, e o alarme corretivo toca o buzzer quando passa dele.
+6. Tudo fica numa caixa impressa em 3D, com os LEDs visíveis e o Mega preso de cabeça para baixo sob a tampa.
+
