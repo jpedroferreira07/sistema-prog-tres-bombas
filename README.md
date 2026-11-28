@@ -20,3 +20,11 @@ Ajudei em todas as partes do projeto, trabalhando em grupo: na montagem da placa
 5. O alarme preventivo acende um LED quando o nível está perto do limite, e o alarme corretivo toca o buzzer quando passa dele.
 6. Tudo fica numa caixa impressa em 3D, com os LEDs visíveis e o Mega preso de cabeça para baixo sob a tampa.
 
+## Ferramentas
+
+| Área | Itens |
+| --- | --- |
+| Microcontrolador | Arduino Mega 2560, programado em C/C++ |
+| Componentes | 3 potenciômetros, LEDs e resistores, display de 7 segmentos D5611, buzzer e jumpers |
+| Impressão 3D | Ultimaker 3, PLA, camada de 0,2 mm, sem suportes, 14 parafusos M3 |
+
