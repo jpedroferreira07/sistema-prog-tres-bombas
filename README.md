@@ -28,3 +28,7 @@ Ajudei em todas as partes do projeto, trabalhando em grupo: na montagem da placa
 | Componentes | 3 potenciômetros, LEDs e resistores, display de 7 segmentos D5611, buzzer e jumpers |
 | Impressão 3D | Ultimaker 3, PLA, camada de 0,2 mm, sem suportes, 14 parafusos M3 |
 
+## A caixa
+
+Caixa de PLA de 165 × 112 × 55 mm, projetada para imprimir sem suportes, com os LEDs visíveis e os controles por fora. A montagem tem 6 passos: base, placa nos pilares, tampa, Arduino Mega sob a tampa, jumpers e fechamento.
+
