@@ -32,3 +32,17 @@ Ajudei em todas as partes do projeto, trabalhando em grupo: na montagem da placa
 
 Caixa de PLA de 165 × 112 × 55 mm, projetada para imprimir sem suportes, com os LEDs visíveis e os controles por fora. A montagem tem 6 passos: base, placa nos pilares, tampa, Arduino Mega sob a tampa, jumpers e fechamento.
 
+![Caixa do sistema em vista explodida](imagens/1.png)
+
+![Diagrama de ligação no protoboard](imagens/4.png)
+
+![Display mostrando a faixa 6 e os três reservatórios](imagens/2.png)
+
+![Caixa pronta](imagens/3.png)
+
+![Passo 2 da montagem: placa nos pilares](imagens/5.png)
+
+![Passo 5 da montagem: jumpers do protoboard aos pinos do Mega](imagens/6.png)
+
+![Funcionamento: a bomba 2 liga com o reservatório abaixo de 30%](imagens/7.png)
+
