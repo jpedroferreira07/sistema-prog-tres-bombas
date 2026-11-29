@@ -46,3 +46,5 @@ Caixa de PLA de 165 × 112 × 55 mm, projetada para imprimir sem suportes, com o
 
 ![Funcionamento: a bomba 2 liga com o reservatório abaixo de 30%](imagens/7.png)
 
+Guia animado da montagem em 7 passos: [imagens/guia-montagem.mp4](imagens/guia-montagem.mp4)
+
