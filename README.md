@@ -48,3 +48,6 @@ Caixa de PLA de 165 × 112 × 55 mm, projetada para imprimir sem suportes, com o
 
 Guia animado da montagem em 7 passos: [imagens/guia-montagem.mp4](imagens/guia-montagem.mp4)
 
+## Desafio
+
+Fazer tudo caber e funcionar numa caixa só: soldar a placa com LEDs e resistores, ligar potenciômetros, display e buzzer ao Mega e projetar uma caixa que imprimisse sem suporte, com os LEDs visíveis e o Arduino preso de cabeça para baixo sob a tampa.
